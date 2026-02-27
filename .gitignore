@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-journal
+.mastra/
+bmad-auto.db*
+orchestrator-state.yaml

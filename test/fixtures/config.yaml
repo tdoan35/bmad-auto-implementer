@@ -1,0 +1,8 @@
+user_name: TestUser
+communication_language: English
+document_output_language: English
+user_skill_level: intermediate
+output_folder: _bmad-output
+planning_artifacts: _bmad-output/planning-artifacts
+implementation_artifacts: _bmad-output/implementation-artifacts
+project_knowledge: docs
